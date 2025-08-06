@@ -1,0 +1,14 @@
+C:\Users\abdul\OneDrive\Desktop\Learning Projects\LibraryManagementApp\bin\Debug\net8.0\LibraryManagementApp.exe
+C:\Users\abdul\OneDrive\Desktop\Learning Projects\LibraryManagementApp\bin\Debug\net8.0\LibraryManagementApp.deps.json
+C:\Users\abdul\OneDrive\Desktop\Learning Projects\LibraryManagementApp\bin\Debug\net8.0\LibraryManagementApp.runtimeconfig.json
+C:\Users\abdul\OneDrive\Desktop\Learning Projects\LibraryManagementApp\bin\Debug\net8.0\LibraryManagementApp.dll
+C:\Users\abdul\OneDrive\Desktop\Learning Projects\LibraryManagementApp\bin\Debug\net8.0\LibraryManagementApp.pdb
+C:\Users\abdul\OneDrive\Desktop\Learning Projects\LibraryManagementApp\obj\Debug\net8.0\LibraryManagementApp.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\abdul\OneDrive\Desktop\Learning Projects\LibraryManagementApp\obj\Debug\net8.0\LibraryManagementApp.AssemblyInfoInputs.cache
+C:\Users\abdul\OneDrive\Desktop\Learning Projects\LibraryManagementApp\obj\Debug\net8.0\LibraryManagementApp.AssemblyInfo.cs
+C:\Users\abdul\OneDrive\Desktop\Learning Projects\LibraryManagementApp\obj\Debug\net8.0\LibraryManagementApp.csproj.CoreCompileInputs.cache
+C:\Users\abdul\OneDrive\Desktop\Learning Projects\LibraryManagementApp\obj\Debug\net8.0\LibraryManagementApp.dll
+C:\Users\abdul\OneDrive\Desktop\Learning Projects\LibraryManagementApp\obj\Debug\net8.0\refint\LibraryManagementApp.dll
+C:\Users\abdul\OneDrive\Desktop\Learning Projects\LibraryManagementApp\obj\Debug\net8.0\LibraryManagementApp.pdb
+C:\Users\abdul\OneDrive\Desktop\Learning Projects\LibraryManagementApp\obj\Debug\net8.0\LibraryManagementApp.genruntimeconfig.cache
+C:\Users\abdul\OneDrive\Desktop\Learning Projects\LibraryManagementApp\obj\Debug\net8.0\ref\LibraryManagementApp.dll
